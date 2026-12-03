@@ -43,3 +43,8 @@
 html.skin-theme-clientpref-night #pagehistory abbr {
 	color: var(--color-base, #202122);
 }
+@media screen and (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os #pagehistory abbr {
+		color: var(--color-base, #202122);
+	}
+}
