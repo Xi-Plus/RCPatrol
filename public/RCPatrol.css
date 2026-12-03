@@ -9,13 +9,14 @@
 }
 
 #pagehistory li.gadget-rcp-autopatrolled {
-	background-color: #eaf3ff;
+	background-color: var(--background-color-progressive-subtle, #eaf3ff);
+	color: var(--color-base, #202122);
 }
 #pagehistory li.gadget-rcp-patrolled {
-	background-color: #eaf3ff;
+	background-color: var(--background-color-progressive-subtle, #eaf3ff);
 }
 #pagehistory li.gadget-rcp-pending {
-	background-color: #fff2cc;
+	background-color: var(--background-color-warning-subtle, #fff2cc);
 }
 
 .gadget-rcp-hist-basic-auto,
@@ -32,8 +33,13 @@
 }
 
 .gadget-rcp-diff-patrolled {
-	background-color: #eaf3ff;
+	background-color: var(--background-color-progressive-subtle, #eaf3ff);
 }
 .gadget-rcp-diff-pending {
-	background-color: #f8f9fa;
+	background-color: var(--background-color-neutral-subtle, #f8f9fa);
+}
+
+/* Fix dark mode */
+html.skin-theme-clientpref-night #pagehistory abbr {
+	color: var(--color-base, #202122);
 }
